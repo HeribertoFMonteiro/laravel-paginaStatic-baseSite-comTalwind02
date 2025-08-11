@@ -1,3 +1,7 @@
+<<<<<<< HEAD
+# laravel-paginaStatic-baseSite-comTalwind 02
+Este projeto é um template base para criação de páginas estaticas usando Laravel (PHP Framework), estilizadas com Tailwind CSS e construídas com Vite 
+=======
 laravel-paginaStatic-baseSite-comTalwind
 
 Descrição detalhada para o README do GitHub
@@ -127,3 +131,4 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+>>>>>>> da88566 (inicial commit - Projeto Laravel base com Tailwind e Vite)# laravel-paginaStatic-baseSite-comTalwind02
